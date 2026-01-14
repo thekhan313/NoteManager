@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1008661854606",
+    "project_id": "notemanagerapp-55786",
+    "storage_bucket": "notemanagerapp-55786.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008661854606:android:4e26f7d51abafe6b9dccdf",
+        "android_client_info": {
+          "package_name": "com.example.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuTtbHCFnSIBXmpHnj545r8V-CuF0Po1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
